@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#F7F8FC">
+
+    <include layout="@layout/toolbar_back"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPickTime" android:layout_width="match_parent"
+                android:layout_height="52dp" android:text="🕐  Pick Feeding Time"
+                android:textAllCaps="false" android:textSize="15sp" android:textColor="#FF6B6B"
+                app:backgroundTint="#FFF0F0" app:cornerRadius="12dp"
+                app:strokeColor="#FF6B6B" app:strokeWidth="1dp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView android:id="@+id/tvSelectedTime" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="No time selected"
+                android:textColor="#FF6B6B" android:textSize="15sp" android:textStyle="bold"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Portion" android:textColor="#6B7280" android:textSize="13sp"
+                android:textStyle="bold" android:layout_marginBottom="6dp"/>
+            <EditText android:id="@+id/etPortion" android:layout_width="match_parent"
+                android:layout_height="52dp" android:background="@drawable/bg_input_field"
+                android:hint="e.g. 1 cup dry food" android:textColorHint="#9CA3AF"
+                android:textColor="#1A1A2E" android:textSize="15sp"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Notes (optional)" android:textColor="#6B7280" android:textSize="13sp"
+                android:textStyle="bold" android:layout_marginBottom="6dp"/>
+            <EditText android:id="@+id/etNotes" android:layout_width="match_parent"
+                android:layout_height="100dp" android:background="@drawable/bg_input_field"
+                android:hint="Any extra notes..." android:textColorHint="#9CA3AF"
+                android:textColor="#1A1A2E" android:textSize="15sp"
+                android:inputType="textMultiLine" android:gravity="top"
+                android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="12dp"
+                android:layout_marginBottom="24dp"/>
+
+            <ProgressBar android:id="@+id/progressBar" android:layout_width="36dp"
+                android:layout_height="36dp" android:layout_gravity="center"
+                android:indeterminateTint="#FF6B6B" android:visibility="gone"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSave" android:layout_width="match_parent"
+                android:layout_height="52dp" android:text="Save Schedule"
+                android:textAllCaps="false" android:textSize="16sp" android:textColor="#FFFFFF"
+                android:textStyle="bold" app:backgroundTint="#FF6B6B" app:cornerRadius="12dp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
